@@ -1,0 +1,42 @@
+
+/* Navbar */
+header{
+  padding-top: 5px;
+  padding: 0 10px;
+  background-color: transparent;
+  position:relative;
+  background-color: #000;
+  z-index: 3;
+  
+}
+.navbar{
+  position: relative;
+  top: 0;
+  left: 0;
+  z-index: 6;
+}
+.nav-logo{
+  height: 30px;
+  margin-top: 7px;
+}
+.row{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+.header-item {
+  cursor: pointer;
+  a{
+    color: #fff;
+    transition: .15s;
+  }
+
+}
+.header-item a:hover{
+color: #aeaeae;
+}
+.menu-icon{
+display: none;
+}
+
